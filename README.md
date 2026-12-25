@@ -27,7 +27,8 @@ Small, verified fixes found by reading real projects' code and confirming the bu
 - [kaist-hacking/RTCON#2](https://github.com/kaist-hacking/RTCON/pull/2) — merged. Bounded an unchecked `memcpy` in crash-deduplication logic; reproduced the exact fault with AddressSanitizer before and after.
 - [B2R2-org/B2R2#501](https://github.com/B2R2-org/B2R2/pull/501) — merged. Fixed a DEBUG/RELEASE behavioral divergence in the SSA lifter's root-selection logic; verified with the project's own real test suite.
 - [postech-compsec/swarmbox#13](https://github.com/postech-compsec/swarmbox/pull/13) — merged. Guarded an out-of-bounds read in mission-config parsing; verified against both a debug-assertion build and the actual release build config.
-- Open: [zardus/preeny#90](https://github.com/zardus/preeny/pull/90), [compsec-snu/petal#2](https://github.com/compsec-snu/petal/pull/2), [WOOSEUNGHOON/Centris-public#7](https://github.com/WOOSEUNGHOON/Centris-public/pull/7)
+- [zardus/preeny#90](https://github.com/zardus/preeny/pull/90) — merged. Fixed memory-safety issues in `crazyrealloc`.
+- Open: [compsec-snu/petal#2](https://github.com/compsec-snu/petal/pull/2), [WOOSEUNGHOON/Centris-public#7](https://github.com/WOOSEUNGHOON/Centris-public/pull/7)
 
 ---
 
